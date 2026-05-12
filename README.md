@@ -42,6 +42,9 @@ Harness chooses from six architecture patterns:
 
 ```text
 .
+|-- .agents/
+|   `-- plugins/
+|       `-- marketplace.json
 +-- marketplace.json
 `-- plugins/
     `-- codex-harness/
@@ -64,24 +67,69 @@ Harness chooses from six architecture patterns:
 
 ### Install as a Codex Plugin
 
-Clone or copy this repository, then point your Codex plugin marketplace at the
-repository marketplace file:
+Register this repository as a Codex plugin marketplace:
 
-```text
-marketplace.json
+```bash
+codex plugin marketplace add limjiyoon/codex-harness
 ```
 
-The marketplace entry resolves the plugin at:
+Then install the plugin from inside Codex:
 
 ```text
-./plugins/codex-harness
+/plugin install codex-harness@codex-harness
+/reload-plugins
 ```
 
-The plugin manifest lives at:
+After reloading, invoke the skill:
+
+```text
+Use $harness to build a Codex harness for this project.
+```
+
+For a local checkout instead of GitHub, register the checkout path:
+
+```bash
+git clone https://github.com/limjiyoon/codex-harness.git
+codex plugin marketplace add /absolute/path/to/codex-harness
+```
+
+You can also run the marketplace command from the checkout:
+
+```bash
+codex plugin marketplace add .
+```
+
+This repository's canonical marketplace file is:
+
+```text
+.agents/plugins/marketplace.json
+```
+
+It exposes one plugin, `codex-harness`, with this entry:
+
+```json
+{
+  "name": "codex-harness",
+  "source": {
+    "source": "local",
+    "path": "./plugins/codex-harness"
+  },
+  "policy": {
+    "installation": "AVAILABLE",
+    "authentication": "ON_INSTALL"
+  },
+  "category": "Productivity"
+}
+```
+
+The plugin manifest is:
 
 ```text
 plugins/codex-harness/.codex-plugin/plugin.json
 ```
+
+There is also a top-level `marketplace.json` with the same entry for tools or
+scripts that prefer an explicit file path.
 
 ### Install as a Plain Skill
 

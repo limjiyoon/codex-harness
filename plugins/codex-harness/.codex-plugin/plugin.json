@@ -5,10 +5,10 @@
   "author": {
     "name": "Harness Manager",
     "email": "noreply@example.com",
-    "url": "https://github.com/revfactory/harness"
+    "url": "https://github.com/limjiyoon/codex-harness"
   },
-  "homepage": "https://github.com/revfactory/harness",
-  "repository": "https://github.com/revfactory/harness",
+  "homepage": "https://github.com/limjiyoon/codex-harness",
+  "repository": "https://github.com/limjiyoon/codex-harness",
   "license": "Apache-2.0",
   "keywords": [
     "codex",
@@ -28,9 +28,9 @@
       "Interactive",
       "Write"
     ],
-    "websiteURL": "https://github.com/revfactory/harness",
-    "privacyPolicyURL": "https://github.com/revfactory/harness",
-    "termsOfServiceURL": "https://github.com/revfactory/harness/blob/main/LICENSE",
+    "websiteURL": "https://github.com/limjiyoon/codex-harness",
+    "privacyPolicyURL": "https://github.com/limjiyoon/codex-harness",
+    "termsOfServiceURL": "https://github.com/limjiyoon/codex-harness/blob/main/LICENSE",
     "defaultPrompt": [
       "Use $harness to build a Codex harness for this project.",
       "Use $harness to design agent roles and skills for my workflow.",
