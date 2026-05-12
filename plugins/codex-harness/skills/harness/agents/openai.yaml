@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness"
+  short_description: "Design Codex agent teams and skills"
+  default_prompt: "Use $harness to design a Codex agent team and generate the skills it needs."

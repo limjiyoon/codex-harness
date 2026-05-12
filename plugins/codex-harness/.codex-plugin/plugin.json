@@ -1,0 +1,41 @@
+{
+  "name": "codex-harness",
+  "version": "0.1.0",
+  "description": "Codex-native Harness meta-skill for designing agent teams, project skills, orchestration rules, and validation gates.",
+  "author": {
+    "name": "Harness Manager",
+    "email": "noreply@example.com",
+    "url": "https://github.com/revfactory/harness"
+  },
+  "homepage": "https://github.com/revfactory/harness",
+  "repository": "https://github.com/revfactory/harness",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "harness",
+    "skills",
+    "agents",
+    "orchestration"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Harness",
+    "shortDescription": "Design Codex agent teams and skills",
+    "longDescription": "A Codex-native port of the Harness meta-skill. It helps create project-specific role prompts, reusable skills, orchestrator workflows, AGENTS.md pointers, and validation checks.",
+    "developerName": "Harness Manager",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/revfactory/harness",
+    "privacyPolicyURL": "https://github.com/revfactory/harness",
+    "termsOfServiceURL": "https://github.com/revfactory/harness/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Use $harness to build a Codex harness for this project.",
+      "Use $harness to design agent roles and skills for my workflow.",
+      "Use $harness to audit and update this project's harness."
+    ],
+    "brandColor": "#3B82F6"
+  }
+}
